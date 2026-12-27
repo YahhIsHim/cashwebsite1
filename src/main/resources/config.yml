@@ -1,0 +1,61 @@
+# Port the website runs on. Put nginx/Caddy in front of it for smp.cash (see README),
+# or set this to 80 if you want it directly on port 80.
+port: 25772
+
+# Where the TrueCashSMP plugin keeps its players (relative to the plugins folder).
+# Money is read from the "balance" value of each player, matched by their "name".
+money-file: "TrueCashSMP/players.yml"
+# Only used if the file above does not exist (the older CashSMP plugin).
+money-data-folder: "CashSMP/playerdata"
+
+# Changed by /startcashwebsite and /stopcashwebsite. Don't need to edit by hand.
+started: false
+
+# Changed by /stopleaderboard and /showleaderboard. When true the website shows the finale screen and sends no data.
+hidden: false
+
+# Roster. Tier letters: S A B C D F
+# "Template" can still be used as a placeholder for an empty slot (always £0).
+teams:
+  jokers:
+    S: SnowySplodge
+    A: Vortecz
+    B: lazycraft_
+    C: CoockieBell
+    D: Envixity1_
+    F: dr4gz__
+  spades:
+    S: xkixo
+    A: geremy0611
+    B: Plonky9
+    C: Saimniiekss
+    D: Caveminerguy
+    F: ItzcallmeJ
+  clubs:
+    S: EthanGobies
+    A: AquaCm_
+    B: misaryx
+    C: Afixity
+    D: YusufVX
+    F: bridgegungun
+  diamonds:
+    S: Cyrllix
+    A: papier_boi
+    B: nytetrix
+    C: ItsMyMuffin
+    D: JeyZ_2
+    F: M1RR0R5040
+  aces:
+    S: _Solvyr
+    A: brlw
+    B: itstictoc
+    C: bxlk
+    D: G0ATEDMc
+    F: Imran1123
+  hearts:
+    S: MiniPraxx
+    A: veverita24
+    B: YahhRamiii
+    C: Vouwel
+    D: bxnie_
+    F: xsiris

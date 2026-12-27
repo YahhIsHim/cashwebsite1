@@ -1,0 +1,3 @@
+# Sends the website's data requests to your Minecraft server (Netlify fetches it for the visitor).
+# The port must match "port:" in plugins/CashSMPWebsite/config.yml and be open on your host.
+/api/state  http://e-cov-6.folium.host:25772/api/state  200
